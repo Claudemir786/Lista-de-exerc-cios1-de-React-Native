@@ -4,24 +4,7 @@
 ECMAScript), Fragmentos (React.Fragment), Estilização (Stylesheet) - Alinhamentos, 
 tamanhos, cores, botões. 
 ---
-**Exercícios Teóricos** 
-1. Pergunta: O que é JSX e qual a sua principal vantagem ao construir interfaces de usuário 
-no React Native em comparação com a criação de elementos via JavaScript puro? 
-2. Pergunta: Qual a diferença entre um export default e um export nomeado? Mostre 
-um exemplo de como importar cada um deles em outro arquivo. 
-3. Pergunta: Explique qual problema o React.Fragment (ou <>...</>) resolve ao 
-renderizar múltiplos elementos em um componente. 
-4. Pergunta: No StyleSheet do React Native, qual a diferença entre as propriedades 
-justifyContent e alignItems? 
-5. Pergunta: Por que é uma boa prática criar estilos usando StyleSheet.create({}) em 
-vez de criar objetos de estilo inline diretamente no componente? 
-6. Pergunta: Qual a diferença de comportamento entre um componente <Button> nativo e 
-um <TouchableOpacity>? 
-7. Pergunta: Como você pode definir uma largura para um componente que seja 80% da 
-largura da tela do dispositivo? 
-8. Pergunta: Para que serve a propriedade onPress de um componente de botão? Que tipo 
-de valor ela espera (string, número, função, etc.)? 
----
+
 **Exercícios Práticos** 
 9. Crie um componente chamado Saudacao.js. Ele deve exibir a frase "Minha Primeira Aula 
 de React Native!" dentro de um componente <Text>. Exporte-o como padrão e importe-o 
